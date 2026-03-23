@@ -1,0 +1,21 @@
+../Drivers/CMSIS/Include/core_cm4.h:1938:34:void __NVIC_SystemReset()	4	static,ignoring_inline_asm
+../Core/Src/humatric_protocol.cpp:30:6:void hp_rx_callback(uint16_t)	16	static
+../Core/Src/humatric_protocol.cpp:40:6:void hp_init()	16	static
+../Core/Src/humatric_protocol.cpp:60:6:void hp_dma_init()	16	static
+../Core/Src/humatric_protocol.cpp:67:6:void hp_parse_command(uint16_t)	48	static
+../Core/Src/humatric_protocol.cpp:256:6:void hp_send_frame(uint8_t)	40	static
+../Core/Src/humatric_protocol.cpp:279:6:void hp_send_ack(uint8_t, uint8_t)	40	static
+../Core/Src/humatric_protocol.cpp:300:6:void hp_send_nack(uint8_t, uint8_t, uint16_t)	40	static
+../Core/Src/humatric_protocol.cpp:323:6:void hp_send_sample_rate(uint8_t, uint8_t)	40	static
+../Core/Src/humatric_protocol.cpp:344:6:void hp_set_sample_rate(uint8_t*)	16	static
+../Core/Src/humatric_protocol.cpp:349:6:void hp_send_channel_mask(uint8_t, uint8_t)	40	static
+../Core/Src/humatric_protocol.cpp:370:6:void hp_set_channel_mask(uint8_t*)	16	static
+../Core/Src/humatric_protocol.cpp:375:6:void hp_send_layout(uint8_t, uint8_t)	64	static
+../Core/Src/humatric_protocol.cpp:406:6:void hp_send_fw_version(uint8_t, uint8_t)	80	static
+../Core/Src/humatric_protocol.cpp:434:6:void hp_send_status(uint8_t, uint8_t)	120	static
+../Core/Src/humatric_protocol.cpp:465:6:void hp_send_ID(uint8_t, uint8_t)	56	static
+../Core/Src/humatric_protocol.cpp:487:6:void get_mcu_uid_ascii(char*)	48	static
+../Core/Src/humatric_protocol.cpp:501:6:void base64_encode(const uint8_t*, size_t, char*)	48	static
+../Core/Src/humatric_protocol.cpp:523:10:uint16_t crc16(uint8_t*, size_t)	32	static
+../Core/Src/humatric_protocol.cpp:542:6:void hp_send_byte(char)	24	static
+../Core/Src/humatric_protocol.cpp:549:6:void hp_send_string(const char*)	16	static

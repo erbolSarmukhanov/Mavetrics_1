@@ -1,0 +1,29 @@
+../Core/Src/ADS131M08.cpp:8:1:ADS131M08::ADS131M08(GPIO_TypeDef*, uint16_t)	7
+../Core/Src/ADS131M08.cpp:40:6:void ADS131M08::cs_low()	2
+../Core/Src/ADS131M08.cpp:49:6:void ADS131M08::cs_high()	2
+../Core/Src/ADS131M08.cpp:62:10:uint16_t ADS131M08::get_status_24()	1
+../Core/Src/ADS131M08.cpp:87:10:uint16_t ADS131M08::reset_24()	2
+../Core/Src/ADS131M08.cpp:114:10:uint16_t ADS131M08::standby_24()	1
+../Core/Src/ADS131M08.cpp:140:10:uint16_t ADS131M08::wakeup_24()	1
+../Core/Src/ADS131M08.cpp:167:10:uint16_t ADS131M08::writeReg_24(uint8_t, uint16_t)	1
+../Core/Src/ADS131M08.cpp:198:10:uint16_t ADS131M08::readReg_24(uint8_t)	1
+../Core/Src/ADS131M08.cpp:228:10:uint16_t ADS131M08::get_status()	1
+../Core/Src/ADS131M08.cpp:249:10:uint16_t ADS131M08::reset()	2
+../Core/Src/ADS131M08.cpp:273:10:uint16_t ADS131M08::standby()	1
+../Core/Src/ADS131M08.cpp:296:10:uint16_t ADS131M08::wakeup()	1
+../Core/Src/ADS131M08.cpp:319:10:uint16_t ADS131M08::lock()	1
+../Core/Src/ADS131M08.cpp:344:10:uint16_t ADS131M08::unlock()	1
+../Core/Src/ADS131M08.cpp:369:10:uint16_t ADS131M08::enableChannel(uint8_t)	1
+../Core/Src/ADS131M08.cpp:383:10:uint16_t ADS131M08::disableChannel(uint8_t)	1
+../Core/Src/ADS131M08.cpp:398:10:uint16_t ADS131M08::setGain(uint8_t, uint16_t)	19
+../Core/Src/ADS131M08.cpp:455:6:void ADS131M08::writeOCAL(uint8_t, int16_t)	9
+../Core/Src/ADS131M08.cpp:506:6:void ADS131M08::writeGCAL(uint8_t, int16_t)	9
+../Core/Src/ADS131M08.cpp:565:10:uint16_t ADS131M08::setOSR(uint16_t)	9
+../Core/Src/ADS131M08.cpp:603:10:uint16_t ADS131M08::globalChop(bool, uint8_t)	1
+../Core/Src/ADS131M08.cpp:617:6:void ADS131M08::getData(int16_t*)	2
+../Core/Src/ADS131M08.cpp:636:6:void ADS131M08::readAllChannels(int16_t*)	2
+../Core/Src/ADS131M08.cpp:656:9:int16_t ADS131M08::twoCompDeco(uint16_t)	2
+../Core/Src/ADS131M08.cpp:670:6:void ADS131M08::spiCommFrame(uint16_t*, uint16_t)	2
+../Core/Src/ADS131M08.cpp:690:10:uint16_t ADS131M08::spiTransferWord(uint16_t)	1
+../Core/Src/ADS131M08.cpp:711:10:uint16_t ADS131M08::writeReg(uint8_t, uint16_t)	1
+../Core/Src/ADS131M08.cpp:742:10:uint16_t ADS131M08::readReg(uint8_t)	1

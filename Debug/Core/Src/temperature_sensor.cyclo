@@ -1,0 +1,3 @@
+../Core/Src/temperature_sensor.cpp:8:6:void ts_init()	3
+../Core/Src/temperature_sensor.cpp:35:6:void ts_control()	2
+../Core/Src/temperature_sensor.cpp:44:9:uint8_t ts_get_temperature()	3

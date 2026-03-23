@@ -1,0 +1,6 @@
+D:\ST\STM32CubeIDE\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/std_abs.h:56:3:long int std::abs(long int)	1
+../Core/Src/plat.cpp:10:6:void plat_control()	5
+../Core/Src/plat.cpp:31:6:void plat_adjust_factor(uint8_t, uint8_t, uint8_t)	22
+../Core/Src/plat.cpp:130:6:void calculate_data()	12
+../Core/Src/plat.cpp:228:6:void tare_control()	2
+../Core/Src/plat.cpp:237:6:void update_tare()	5

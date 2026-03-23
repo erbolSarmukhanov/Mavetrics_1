@@ -1,0 +1,7 @@
+D:\ST\STM32CubeIDE\STM32CubeIDE\plugins\com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.13.3.rel1.win32_1.0.0.202411081344\tools\bin/../lib/gcc/arm-none-eabi/13.3.1/../../../../arm-none-eabi/include/c++/13.3.1/bits/std_abs.h:56:3:long int std::abs(long int)	1
+../Core/Src/printout.cpp:6:6:void printout_init()	1
+../Core/Src/printout.cpp:11:6:void printout_control()	3
+../Core/Src/printout.cpp:24:6:void print_data()	2
+../Core/Src/printout.cpp:68:6:void print_test()	5
+../Core/Src/printout.cpp:101:6:void serialSendByte(char)	2
+../Core/Src/printout.cpp:108:6:void serialPrint(const char*)	2

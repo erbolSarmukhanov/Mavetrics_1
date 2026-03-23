@@ -1,0 +1,8 @@
+../Core/Src/server.cpp:10:6:void server_RxCpltCallback()	8	static
+../Core/Src/server.cpp:16:6:void server_init()	8	static
+../Core/Src/server.cpp:31:6:void server_control()	8	static
+../Core/Src/server.cpp:51:6:void parse_server_message()	4	static
+../Core/Src/server.cpp:59:6:void send_byte_to_server(char)	24	static
+../Core/Src/server.cpp:65:6:void send_message_to_server(const char*)	16	static
+../Core/Src/server.cpp:74:6:void send_data_to_server()	40	static
+../Core/Src/server.cpp:101:6:void write_uint32(uint8_t*, uint8_t, uint32_t)	24	static

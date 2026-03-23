@@ -1,0 +1,5 @@
+../Core/Src/dac.cpp:20:6:void dac_init()	5
+../Core/Src/dac.cpp:53:6:void dac_update_outputs()	3
+../Core/Src/dac.cpp:62:6:void dac_output_control()	2
+../Core/Src/dac.cpp:66:1:void __static_initialization_and_destruction_0()	1
+../Core/Src/dac.cpp:66:1:cpp)	1
